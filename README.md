@@ -4,14 +4,14 @@ I'm a Computer Science student who enjoys exploring technology, building things,
 
 I'm interested in both **Software Development** and **Cybersecurity**. I like experimenting with new technologies, solving problems, and turning what I learn into practical projects.
 
-### 💻 What I'm working with
+###  What I'm working with
 
 - **Languages:** Python, C
 - **Backend:** Flask
 - **Database:** SQL
 - **Other tools:** Linux, Git, GitHub
 
-### 🌱 Currently exploring
+###  Currently exploring
 
 - Software Engineering
 - Cybersecurity & Ethical Hacking
@@ -20,13 +20,13 @@ I'm interested in both **Software Development** and **Cybersecurity**. I like ex
 
 
 
-### 📌 What's next?
+###  What's next?
 
 Learning more, building better projects, making mistakes, fixing them, and getting a little better every day.
 
 ---
 
-*Still learning. Always building.* 🚀
+*Still learning. Always building.* 
 <!--
 **MuhammedLizan/MuhammedLizan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
